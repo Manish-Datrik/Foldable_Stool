@@ -5,7 +5,7 @@
 The Foldable Step Stool is a CAD design project created using Autodesk Fusion 360. The main aim of this project is to design a compact stool with a strong support structure, folding legs, hinge connections, and a locking mechanism.
 
 The design is divided into separate components to make the assembly easier to understand and manage. Each part was designed and positioned in Fusion 360 before creating the final assembly.
-
+Printables :- https://www.printables.com/model/1941141-foldable_stool
 ## Software Used
 
 - Autodesk Fusion 360

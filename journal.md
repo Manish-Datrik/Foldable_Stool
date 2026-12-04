@@ -1,5 +1,5 @@
 # date:03/12
-# time spent:0.9hrs
+# time spent:1.3hrs
 ## description:
 Started by creating the main top platform of the foldable stool. Added rounded corners and eight grooves on the upper surface to provide better grip. Also included four mounting areas underneath for connecting the support frames. Checked the dimensions and made sure the platform was ready for the next parts.
 ## Images
@@ -13,7 +13,7 @@ Started by creating the main top platform of the foldable stool. Added rounded c
 ------
 
 # date:03/12
-# time spent:0.9hrs
+# time spent:1.45hrs
 ## description:
 Worked on creating the left and right support frames for the stool. Both frames were made with the same dimensions and included vertical rails, bottom connecting bars and upper mounting tabs. Adjusted the mounting pads to match the frame positions properly. Added small rounded edges to the hinge tabs and checked the alignment of both frames.
 ## Images
@@ -25,7 +25,7 @@ Worked on creating the left and right support frames for the stool. Both frames 
 ------
 
 # date:03/12
-# time spent:0.9hrs
+# time spent:1.2hrs
 ## description:
 Created four diagonal support bars and arranged them into two crossed pairs, one at the front and one at the rear. These bars form the main folding support arrangement between the two frames. Added rounded ends and checked their positions to maintain enough space between the bars and surrounding parts. Kept each bar as a separate component for easier assembly.
 ## Images
@@ -38,7 +38,7 @@ Created four diagonal support bars and arranged them into two crossed pairs, one
 ------
 
 # date:03/12
-# time spent:0.9hrs
+# time spent:0.75hrs
 ## description:
 Worked on adding the hinge brackets, pivot pins, centre pins and spacers for the folding mechanism. Positioned the connections between the diagonal bars and support frames. Added pivot blocks and bushings to keep the connections properly aligned. Checked the clearances and made sure the individual components were placed correctly.
 ## Images
@@ -50,7 +50,7 @@ Worked on adding the hinge brackets, pivot pins, centre pins and spacers for the
 ------
 
 # date:03/12
-# time spent:0.9hrs
+# time spent:0.75hrs
 ## description:
 Added the locking brace mechanism to help keep the stool in its open position. Created the brace arms, joint pins, locking sleeves and protective hinge covers for both the front and rear sides. Also added rubber foot pads to the bottom of the support frames. Checked the placement of the smaller components and completed the remaining assembly details.
 ## Images
@@ -63,9 +63,9 @@ Added the locking brace mechanism to help keep the stool in its open position. C
 ------
 
 # date:03/12
-# time spent:0.9hrs
+# time spent:1.35hrs
 ## description:
-Completed the main assembly by bringing all the individual components together in Fusion 360. Created the required rigid, revolute and slider joints and checked the alignment of the pins and brackets. The interference check showed no overlapping parts in the open position. During the folding test, I found that the support frames were fixed to the platform, preventing the stool from folding. Identified the need for platform hinges and sliding pivot connections as the next improvements.
+Completed the main assembly by bringing all components together in Fusion 360. Created the required rigid, revolute and slider joints and checked the alignment of the pins and brackets. The interference check showed no overlapping parts in the open position. During the folding test, I found that the support frames were fixed to the platform, preventing the stool from folding. Identified the need for platform hinges and sliding pivot connections as the next improvements.
 ## Images
 <img width="885" height="503" alt="image" src="https://github.com/user-attachments/assets/8ae6960a-2905-425b-9122-cac675dddc79" />
 <img width="940" height="793" alt="image" src="https://github.com/user-attachments/assets/a0722560-b648-4e96-b718-573c00e1047f" />
